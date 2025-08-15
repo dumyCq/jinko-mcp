@@ -12,6 +12,10 @@ We are the first MCP server to give access to 2 millions of hotels with shopping
 
 MCP (Model Context Protocol) is an open protocol that standardizes how applications provide context to LLMs - think of it as a USB-C port for AI applications, connecting models to external data sources and tools.
 
+<a href="https://glama.ai/mcp/servers/@dumyCq/jinko-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@dumyCq/jinko-mcp/badge" alt="Jinko Hotel Booking Server MCP server" />
+</a>
+
 ## Features
 
 1. **Find Place**: Convert user's location query into standardized place information with coordinates
